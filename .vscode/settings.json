@@ -1,0 +1,36 @@
+{
+    "sqltools.connections": [
+        {
+            "mysqlOptions": {
+                "authProtocol": "default",
+                "enableSsl": "Disabled"
+            },
+            "ssh": "Disabled",
+            "previewLimit": 50,
+            "server": "localhost",
+            "port": 3306,
+            "driver": "MySQL",
+            "name": "Hotel_Schema_Setup",
+            "database": "Hotel_Schema",
+            "username": "kavya",
+            "password": "Kavya@258",
+            "connectionTimeout": 30
+        },
+        {
+            "mysqlOptions": {
+                "authProtocol": "default",
+                "enableSsl": "Disabled"
+            },
+            "ssh": "Disabled",
+            "previewLimit": 50,
+            "server": "localhost",
+            "port": 3306,
+            "driver": "MySQL",
+            "name": "Clinic_Schema_Setup",
+            "database": "Clinic_Schema",
+            "username": "kavya",
+            "password": "Kavya@258",
+            "connectionTimeout": 30
+        }
+    ]
+}
